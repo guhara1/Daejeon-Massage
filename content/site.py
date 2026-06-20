@@ -1,11 +1,16 @@
 # 사이트 공통 설정
 # 배포 도메인 확정 후 BASE_URL 을 실제 도메인으로 변경하세요.
-BASE_URL = "https://www.ganda-go.example.com"
+BASE_URL = "https://daejeon-massage.pages.dev"
 
 BRAND = "간다GO"
 BRAND_MARK = "GO"
 PHONE = "0508-202-4719"
 PHONE_DISPLAY = "0508-202-4719"
+
+# IndexNow(빙·네이버 즉시 색인 통보) 키. 루트에 {KEY}.txt 파일로도 노출된다.
+INDEXNOW_KEY = "f315443bce00e8d42f7e16d436589a6c"
+# 푸터 문의 텔레그램
+TELEGRAM_URL = "https://t.me/googleseolab"
 
 # 상단 메뉴 — 하위 메뉴에는 키워드("출장마사지")를 반복하지 않고
 # 지역명·역명·생활권명만 표시한다. 키워드는 각 페이지의 Title·H1·본문에서만 사용한다.

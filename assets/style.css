@@ -733,3 +733,25 @@ th { background: var(--panel-2); color: var(--gold-soft); font-family: var(--ser
 
 /* 가로 스크롤 방지 */
 body { overflow-x: hidden; }
+
+/* ── 푸터 문의 버튼 (오렌지 + 텔레그램) ───── */
+.footer-tg { display: flex; gap: 10px; flex-wrap: wrap; }
+.footer-tg-btn {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 9px 18px; border-radius: 22px; white-space: nowrap;
+  font-size: 0.82rem; font-weight: 800; letter-spacing: 0.02em;
+  color: #2a1000 !important;
+  background: linear-gradient(135deg, #ffb24d 0%, #ff8a1e 45%, #f2640a 100%);
+  border: 1px solid rgba(255, 170, 90, 0.6);
+  box-shadow: inset 0 1px 0 rgba(255, 240, 220, 0.5), 0 6px 18px rgba(242, 100, 10, 0.32);
+  transition: transform 0.15s, filter 0.15s, box-shadow 0.15s;
+}
+.footer-tg-btn:hover {
+  color: #2a1000 !important; transform: translateY(-2px); filter: brightness(1.05);
+  box-shadow: inset 0 1px 0 rgba(255, 240, 220, 0.6), 0 10px 26px rgba(242, 100, 10, 0.45);
+}
+.footer-tg-btn svg { width: 15px; height: 15px; fill: #2a1000; }
+@media (max-width: 920px) {
+  .footer-tg { width: 100%; }
+  .footer-tg-btn { flex: 1; justify-content: center; }
+}
